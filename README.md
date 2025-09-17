@@ -30,13 +30,10 @@ Set your key as an environment variable before running:
 ```bash
 export OPENAI_API_KEY=sk-yourkeyhere
 ```
-
-(If on Windows PowerShell use:  
+If on Windows PowerShell use:  
 ```powershell
 $env:OPENAI_API_KEY="sk-yourkeyhere"
-```)
-
----
+```
 
 ## ▶️ Run the demo
 
@@ -47,8 +44,10 @@ python ragas_demo.py
 You should see results like:
 
 ```
+python ragas_demo.py
+Evaluating: 100%|██████████████████████████████████████████████████████████████████████████████████| 4/4 [00:10<00:00,  2.58s/it]
 RAGAS Evaluation Results:
-{'faithfulness': 0.85, 'answer_relevancy': 0.92}
+{'faithfulness': 0.0000, 'answer_relevancy': 0.7441}
 ```
 
 ## 📂 Project Structure
